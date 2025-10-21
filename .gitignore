@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Application specific
+uploads/
+*.csv
+!tests/data/*.csv
+*.log
+
+# Docker
+*.dockerignore
+
+# Backup
+backup/
+backup_old/
+
+# Test files
+my_data.csv
+test_data.csv
+path_traversal.csv
+malicious.php
+
+# Temporary
+git_igno
